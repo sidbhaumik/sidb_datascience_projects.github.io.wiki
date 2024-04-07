@@ -1,1 +1,1 @@
-Welcome to my Applied Data Science Project wiki!
+Welcome to Applied Data Science Project wiki!
